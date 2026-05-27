@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingsave",
+        "uuid": 3582080,
+        "checksum": "mk3irc"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
